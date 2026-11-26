@@ -35,6 +35,16 @@ Developing a full stack music player using React, Node.js, Express, and MongoDB.
 
 ---
 
+## 🎖️ Badges & Achievements
+
+<p align="center">
+  <a href="https://cloud.layer5.io/user/70c12e28-103e-42c4-9b07-1edce0fb3d53?tab=badges&badge=first-design">
+    <img width="140px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 Design Pioneer Badge" />
+  </a>
+</p>
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
